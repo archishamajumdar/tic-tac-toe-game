@@ -1,0 +1,16 @@
+{
+  "name": "tic-tac-toe-neo",
+  "version": "1.0.0",
+  "description": "Modern Tic Tac Toe with FastAPI and Vite",
+  "main": "index.html",
+  "scripts": {
+    "dev": "concurrently \"python app.py\" \"vite\"",
+    "start": "python app.py",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "concurrently": "^8.2.2"
+  }
+}
